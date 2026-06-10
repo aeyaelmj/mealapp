@@ -1,0 +1,155 @@
+.detail-screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.detail-header {
+  padding: 14px 16px 10px;
+  background: #fff;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  color: #333;
+  font-family: 'Roboto', sans-serif;
+  padding: 4px 0;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.back-btn:hover {
+  color: #000;
+}
+
+.detail-scroll {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.detail-hero-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  background: #222;
+}
+
+.detail-hero-placeholder {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 50px;
+}
+
+.detail-body {
+  padding: 16px 16px 40px;
+}
+
+.detail-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000;
+  text-align: center;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.detail-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+/* Ingrédients */
+.ingredients-list {
+  list-style: none;
+  margin-bottom: 22px;
+}
+
+.ingredient-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 9px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.ingredient-row:last-child {
+  border-bottom: none;
+}
+
+.ingredient-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #111;
+}
+
+.ingredient-bullet {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #111;
+  flex-shrink: 0;
+}
+
+.ingredient-measure {
+  font-size: 13px;
+  color: #555;
+  text-align: right;
+  padding-left: 8px;
+}
+
+/* Instructions */
+.instructions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.instruction-step {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.step-number {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #111;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.step-text {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+  flex: 1;
+}
+
+/* Etats */
+.error-state {
+  text-align: center;
+  padding: 48px 16px;
+  color: #aaa;
+  font-size: 15px;
+}
